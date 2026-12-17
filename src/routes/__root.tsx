@@ -92,7 +92,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     links: [
       {
         rel: "stylesheet",
-        href: "/site.css?v=3",
+        href: "/site.css?v=4",
       },
       { rel: "icon", href: "/favicon.png", type: "image/png" },
     ],
