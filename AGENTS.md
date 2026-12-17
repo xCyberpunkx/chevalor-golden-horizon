@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+- Keep this single-page site at `src/routes/index.tsx` using TanStack Start and React; styling uses Tailwind v4 and semantic tokens in `src/styles.css` to maintain a lightweight, consistent presentation.
+- Store uploaded brand imagery as CDN asset pointers; the favicon is a local square image so browsers can display it reliably.
