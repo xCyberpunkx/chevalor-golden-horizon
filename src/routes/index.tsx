@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -34,12 +34,6 @@ function ComingSoon() {
         <div className="orbit-point" />
         <div className="fine-texture" />
       </div>
-      <header className="site-header relative z-10 flex items-center justify-between">
-        <Link to="/" aria-label="CHEVALOR SOLUTIONS — Accueil" className="brand-link"><BrandLogo compact /></Link>
-        <nav aria-label="Navigation principale">
-          <Link to="/" aria-current="page" className="home-link">Accueil<span aria-hidden="true" /></Link>
-        </nav>
-      </header>
       <main id="contenu" className="hero relative z-10 flex flex-1 flex-col items-center justify-center text-center">
         <div className="hero-content">
           <div className="hero-brand entrance"><BrandLogo /></div>
