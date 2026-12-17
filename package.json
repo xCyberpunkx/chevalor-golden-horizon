@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite dev",
     "build": "bun run styles && vite build",
-    "build:hostinger": "bun run build && bun scripts/export-static.mjs",
+    "build:hostinger": "CHEVALOR_STATIC_EXPORT=true bun run build && bun scripts/export-static.mjs",
     "build:dev": "bun run styles && vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",

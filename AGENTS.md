@@ -33,4 +33,4 @@ use the editor.
 - Keep this single-page site at `src/routes/index.tsx` using TanStack Start and React; styling uses Tailwind v4 and semantic tokens in `src/styles.css` to maintain a lightweight, consistent presentation.
 - Store all site assets in `public/`, including the original logo, favicon, and fonts, as requested for direct static serving.
 - Serve `public/site.css` compiled from `src/styles.css` with `bun run styles`; regenerate after styling changes and before builds to avoid development-only stylesheet URLs in the preview.
-- Prerender only the public homepage; `bun run build:hostinger` exports the public client output to `dist` for shared hosting, while the standard build retains server artifacts required by Lovable publishing.
+- Disable prerendering for standard Node.js and Lovable deployments to avoid build-time local-server crawling; only `bun run build:hostinger` opts into homepage prerendering and exports static files to `dist` for shared hosting.

@@ -1,4 +1,4 @@
 # Current tasks
-- [x] Replace the dark presentation with a refined white-and-gold design.
-- [x] Generate and check static deployment output in dist for Hostinger.
-- [x] Verify desktop, tablet, and phone layouts.
+- [x] Disable prerender crawling for standard deployment builds while preserving the optional static export.
+- [x] Run the production build and check its output (exit 0, no prerender crawl; existing test passes).
+- [x] Prepare the verified deployment fix for the connected branch; repository sync is handled by Lovable.

@@ -9,12 +9,15 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
+// Only the explicit shared-hosting export needs build-time HTML generation.
+const staticExport = process.env["CHEVALOR_STATIC_EXPORT"] === "true";
+
 export default defineConfig({
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
-    pages: [{ path: "/" }],
-    prerender: { enabled: true, autoStaticPathsDiscovery: false },
+    pages: staticExport ? [{ path: "/" }] : [],
+    prerender: { enabled: staticExport, autoStaticPathsDiscovery: false },
   },
 });
