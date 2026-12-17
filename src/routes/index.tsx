@@ -1,5 +1,4 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import logo from "@/assets/chevalor-logo.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -18,7 +17,7 @@ export const Route = createFileRoute("/")({
 function BrandLogo({ compact = false }: { compact?: boolean }) {
   return (
     <span className={compact ? "brand-plaque brand-plaque-small" : "brand-plaque"}>
-      <img src={logo.url} alt="CHEVALOR SOLUTIONS" width="1920" height="510" fetchPriority="high" />
+      <img src="/chevalor-logo.png" alt="CHEVALOR SOLUTIONS" width="1920" height="510" fetchPriority="high" />
     </span>
   );
 }

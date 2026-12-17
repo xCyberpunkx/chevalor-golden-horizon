@@ -31,4 +31,5 @@ use the editor.
 
 ## Architecture
 - Keep this single-page site at `src/routes/index.tsx` using TanStack Start and React; styling uses Tailwind v4 and semantic tokens in `src/styles.css` to maintain a lightweight, consistent presentation.
-- Store uploaded brand imagery as CDN asset pointers; the favicon is a local square image so browsers can display it reliably.
+- Store all site assets in `public/`, including the original logo, favicon, and fonts, as requested for direct static serving.
+- Serve `public/site.css` compiled from `src/styles.css` with `bun run styles`; regenerate after styling changes and before builds to avoid development-only stylesheet URLs in the preview.
